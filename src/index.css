@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Manrope", sans-serif;
+  
+  --color-surface-container: #f0ede9;
+  --color-surface-container-low: #f6f3ee;
+  --color-surface-bright: #fcf9f4;
+  --color-surface-dim: #dcdad5;
+  --color-background: #fcf9f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-background: #1c1c19;
+  --color-on-surface: #1c1c19;
+  --color-primary: #8d4b00;
+  --color-primary-container: #b15f00;
+  --color-on-primary: #ffffff;
+  --color-secondary: #3f6833;
+  --color-secondary-container: #bdedaa;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #904917;
+  --color-outline: #887364;
+  --color-outline-variant: #dbc2b0;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-background text-on-background;
+  }
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px -20px rgba(28, 28, 25, 0.05);
+}
+
+.glass-nav {
+  background-color: rgba(252, 249, 244, 0.8);
+  backdrop-filter: blur(20px);
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(135deg, #8d4b00 0%, #b15f00 100%);
+}
